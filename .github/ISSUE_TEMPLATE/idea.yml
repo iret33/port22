@@ -1,0 +1,12 @@
+name: Idea or question
+description: Suggest a feature or ask how something works
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Leave out passwords, private keys, server addresses and usernames.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+    validations:
+      required: true
